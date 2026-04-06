@@ -29,4 +29,7 @@ public class Cliente {
         System.out.println("Nombre: " + getNombreCompleto());
         System.out.println("Telefono: " + telefono);
     }
+    public void saludar() {
+    System.out.println("Hola, soy " + getNombreCompleto());
+}
 }
